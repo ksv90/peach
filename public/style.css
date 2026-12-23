@@ -3,3 +3,41 @@
 body {
   user-select: none;
 }
+
+a.current-viewer {
+  position: absolute;
+  top: 0;
+  right: 16px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 48px;
+  color: #e2e8f0;
+  font: 14px/1.4 Inter, sans-serif;
+}
+
+.current-viewer strong {
+  color: #90cdf4;
+  font-weight: 600;
+}
+
+.current-viewer:hover strong,
+.current-viewer:focus-visible strong {
+  text-decoration: underline;
+}
+
+@media (max-width: 780px) {
+  .current-viewer span {
+    display: none;
+  }
+}
+
+@media (max-width: 590px) {
+  a.current-viewer {
+    position: static;
+    justify-content: center;
+    height: 32px;
+    background: #1e1e1e;
+  }
+}
